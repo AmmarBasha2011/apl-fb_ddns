@@ -1,0 +1,20 @@
+{
+  "name": "fb_ddns",
+  "package": "fb-ddns",
+  "version": "1.0.0",
+  "title": "مكتبة fb_ddns للغة APL",
+  "description": "مكتبة fb_ddns للغة APL. كلمات عربية للغة APL تلف حزمة fb_ddns.",
+  "entry": "fb_ddns_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fb-ddns"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fb_ddns"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fb_ddns"
+}
